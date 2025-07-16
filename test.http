@@ -1,0 +1,21 @@
+@server=http://localhost:4004
+
+
+### Action updateCandidates
+# @name updateCandidates
+POST {{server}}/odata/v4/jobReqs/updateCandidates
+Content-Type: application/json
+
+{}
+
+### JobRequisitionsSkills
+# @name JobRequisitionsSkills_GET
+GET {{server}}/odata/v4/jobReqs/JobRequisitionSkillSet
+
+### CandidateSkills
+# @name CandidateSkills_GET
+GET {{server}}/odata/v4/jobReqs/CandidateSkillSet
+
+### Skills
+# @name Skills_GET
+GET {{server}}/odata/v4/jobReqs/SkillSet

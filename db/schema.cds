@@ -8,10 +8,11 @@ using {
 
 entity Skills : cuid, managed {
     name           : String(100) not null;
+    jobRequisitionSkills : Composition of many JobRequisitionsSkills on jobRequisitionSkills.skill = $self;
+    candidateSkills : Composition of many CandidateSkills on candidateSkills.skill = $self;
     embeddingVector : Vector = VECTOR_EMBEDDING(
         name, 'QUERY', 'SAP_NEB.20240715'
     ) stored @title: 'Embedding Vector';
-
 }
 
 entity Candidates : cuid, managed {
