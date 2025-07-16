@@ -1,0 +1,19 @@
+@server=http://localhost:4004
+@service=/odata/v4
+
+
+
+
+### Perform embedding search for skills
+GET  {{server}}{{service}}/jobReqs/SkillCosineSimilarity(skill_id_1='1',skill_id_2='2')/Set
+
+
+### Retrieve job requisitions with their matched skills
+GET  {{server}}{{service}}/jobReqs/JobRequisitionSet?$expand=matches($expand=machtedskills)
+
+### test action caluclateMatches
+### Call calculateMatches action for a specific JobRequisition (e.g., id='J1')
+POST {{server}}{{service}}/jobReqs/JobRequisitionSet('J1')/calculateMatches
+Content-Type: application/json
+
+{}
