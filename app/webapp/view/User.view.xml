@@ -153,7 +153,7 @@
         >
           <form:content>
             <m:Label text="{i18n>user.header.description}" />
-            <m:Text text="{jobReqs>description}" />
+            <m:FormattedText htmlText="{jobReqs>description}" />
 
             <m:Label text="{i18n>user.header.skills}" />
             <m:VBox

@@ -42,3 +42,9 @@ coverage/
 app/webapp/resources/
 app/webapp/test-resources/
 
+
+# added by cds
+.cdsrc-private.json
+
+# Ignore cds-models directory
+@cds-models/
