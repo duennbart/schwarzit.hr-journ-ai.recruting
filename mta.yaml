@@ -1,0 +1,59 @@
+_schema-version: 3.3.0
+ID: recruiting
+version: 1.0.0
+description: "A simple CAP project."
+parameters:
+  enable-parallel-deployments: true
+build-parameters:
+  before-all:
+    - builder: custom
+      commands:
+        - npm ci
+        - npx cds build --production
+        - npm run build:app
+modules:
+  - name: recruiting-app
+    # we use staticfile to re-use the build artifact that was created via
+    # 'ui5 build' and so we are able to config the build parameters in the app
+    type: staticfile
+    path: app/dist/
+    parameters:
+      disk-quota: 512M
+      memory: 256M
+      buildpack: staticfile_buildpack
+    # provides:
+    #   - name: app-files # required by consumers frontend (e.g. approuter)
+    #     properties:
+    #       srv-url: ${default-url}
+    # requires:
+    #   - name: rocketapply-logging-service
+
+  - name: recruiting-srv
+    type: nodejs
+    path: gen/srv
+    parameters:
+      instances: 1
+      buildpack: nodejs_buildpack
+    build-parameters:
+      builder: npm-ci
+    provides:
+      - name: srv-api # required by consumers of CAP services (e.g. approuter)
+        properties:
+          srv-url: ${default-url}
+    requires:
+      - name: recruiting-db
+
+  - name: recruiting-db-deployer
+    type: hdb
+    path: gen/db
+    parameters:
+      buildpack: nodejs_buildpack
+    requires:
+      - name: recruiting-db
+
+resources:
+  - name: recruiting-db
+    type: com.sap.xs.hdi-container
+    parameters:
+      service: hana
+      service-plan: hdi-shared

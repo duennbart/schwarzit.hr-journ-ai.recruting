@@ -1,0 +1,121 @@
+{
+  "_version": "1.12.0",
+
+  "sap.app": {
+    "id": "schwarzit.hr.journ.ai.recruiting",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "applicationVersion": {
+      "version": "${version}"
+    },
+    "sourceTemplate": {
+      "id": "generator-ui5-ts-app",
+      "version": "1.1.0"
+    },
+    "dataSources": {
+      "jobReqs": {
+        "uri": "/odata/v4/jobReqs/",
+        "type": "OData",
+        "settings": {
+          "odataVersion": "4.0"
+        }
+      }
+    }
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {},
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "schwarzit.hr.journ.ai.recruiting.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+
+    "dependencies": {
+      "minUI5Version": "1.138.0",
+      "libs": {
+        "sap.ui.core": {},
+        "sap.m": {}
+      }
+    },
+
+    "handleValidation": true,
+
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "schwarzit.hr.journ.ai.recruiting.i18n.i18n",
+          "supportedLocales": ["en", "de"],
+          "fallbackLocale": "en",
+          "async": true
+        }
+      },
+      "appData": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/appData.json"
+      },
+      "jobReqs": {
+        "dataSource": "jobReqs",
+        "settings": {
+          "operationMode": "Server"
+        }
+      }
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "schwarzit.hr.journ.ai.recruiting.view",
+        "controlId": "layout",
+        "controlAggregation": "beginColumnPages",
+        "async": true
+      },
+      "routes": [
+        {
+          "pattern": "",
+          "name": "main",
+          "target": "main"
+        },
+        {
+          "pattern": "user/{userId}",
+          "name": "user",
+          "target": [
+            "main",
+            "user"
+          ]
+        }
+      ],
+      "targets": {
+        "main": {
+          "viewId": "main",
+          "viewName": "Main",
+          "controlAggregation": "beginColumnPages"
+        },
+        "user": {
+          "viewId": "user",
+          "viewName": "User",
+          "controlAggregation": "midColumnPages"
+        }
+      }
+    }
+  }
+}

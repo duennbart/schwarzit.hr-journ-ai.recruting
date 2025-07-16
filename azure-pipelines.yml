@@ -1,0 +1,44 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - task: DownloadSecureFile@1
+    name: npmrc
+    inputs:
+      secureFile: '.npmrc'
+    displayName: 'Download secure file'
+
+  - script: |
+      cp $(npmrc.secureFilePath) ./app
+    displayName: 'Copy secure file to app folder'
+
+  - script: |
+      mv $(npmrc.secureFilePath) ./
+    displayName: 'Move secure file'
+
+  - task: Npm@1
+    displayName: 'Install CAP dependencies'
+    inputs:
+      command: ci
+
+  - task: Npm@1
+    displayName: 'Install UI5 dependencies'
+    inputs:
+      command: ci
+      workingDir: ./app
+
+  - task: Npm@1
+    displayName: 'Installing MBT and executing build in current directory...'
+    inputs:
+      command: custom
+      customCommand: 'run build:mta'
+
+  - task: PublishBuildArtifacts@1
+    condition: succeeded()
+#    condition: and(succeeded(), ne(variables['Build.Reason'], 'PullRequest'))
+    displayName: 'Publish build...'
+    inputs:
+      pathToPublish: './dist'

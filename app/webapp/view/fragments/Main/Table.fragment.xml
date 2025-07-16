@@ -1,0 +1,50 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:customData="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1"
+  core:require="{
+    formatter: 'schwarzit/hr/journ/ai/recruiting/model/formatter'
+  }"
+>
+
+  <Table
+    id="jobReqsTable"
+    itemPress="._onListItemPress"
+    busyIndicatorDelay="500"
+    growing="true"
+    growingScrollToLoad="true"
+    growingThreshold="50"
+  >
+    <headerToolbar>
+      <OverflowToolbar style="Clear">
+        <Title text="{i18n>main.table.title} ({appData>/tableItemsCount})" />
+        <ToolbarSpacer />
+        <!-- <Button
+          icon="sap-icon://create-form"
+          text="{i18n>tableToolbarButtonVacancy}"
+          type="Default"
+          press="._onVacancyPress"
+        /> -->
+        <Button
+          icon="sap-icon://synchronize"
+          text="{i18n>main.table.button.refresh}"
+          type="Default"
+          press=".onUpdateCandidatesPress"
+        />
+      </OverflowToolbar>
+    </headerToolbar>
+
+    <columns>
+      <Column
+        width="100px"
+      >
+        <Text text="{i18n>main.table.column.id}" />
+      </Column>
+      <Column>
+        <Text text="{i18n>main.table.column.title}" />
+      </Column>
+    </columns>
+
+  </Table>
+
+</core:FragmentDefinition>

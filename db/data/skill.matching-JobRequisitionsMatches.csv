@@ -1,0 +1,6 @@
+ID,jobRequisition_id,candidate_ID,matchScore,createdAt,createdBy,modifiedAt,modifiedBy
+1,J1,C1,95,2025-07-15T10:00:00Z,admin,2025-07-15T10:00:00Z,admin
+2,J2,C2,88,2025-07-15T10:05:00Z,admin,2025-07-15T10:05:00Z,admin
+3,J3,C3,80,2025-07-15T10:10:00Z,admin,2025-07-15T10:10:00Z,admin
+4,J4,C4,85,2025-07-15T10:15:00Z,admin,2025-07-15T10:15:00Z,admin
+5,J5,C5,90,2025-07-15T10:20:00Z,admin,2025-07-15T10:20:00Z,admin

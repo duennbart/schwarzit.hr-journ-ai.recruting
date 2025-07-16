@@ -1,0 +1,21 @@
+<mvc:View
+  controllerName="schwarzit.hr.journ.ai.recruiting.controller.Main"
+  displayBlock="true"
+  xmlns="sap.m"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns:core="sap.ui.core"
+>
+
+  <!-- The Page is simply responsible for a ScrollContainer around the Table -->
+  <Page
+    showHeader="false"
+  >
+    <content>
+      <core:Fragment
+        fragmentName="schwarzit.hr.journ.ai.recruiting.view.fragments.Main.Table"
+        type="XML"
+      />
+    </content>
+  </Page>
+
+</mvc:View>

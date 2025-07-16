@@ -1,0 +1,27 @@
+<mvc:View
+  controllerName="schwarzit.hr.journ.ai.recruiting.controller.App"
+  displayBlock="true"
+  xmlns="sap.m"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns:core="sap.ui.core"
+>
+
+  <App id="app">
+    <Page>
+      <customHeader>
+        <core:Fragment
+          fragmentName="schwarzit.hr.journ.ai.recruiting.view.fragments.App.ShellBar"
+          type="XML"
+        />
+      </customHeader>
+
+      <content>
+        <core:Fragment
+          fragmentName="schwarzit.hr.journ.ai.recruiting.view.fragments.App.DynamicPage"
+          type="XML"
+        />
+      </content>
+    </Page>
+  </App>
+
+</mvc:View>

@@ -1,0 +1,25 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:customData="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1"
+  core:require="{
+    formatter: 'schwarzit/hr/journ/ai/recruiting/model/formatter'
+  }"
+>
+
+  <ColumnListItem
+    type="Navigation"
+  >
+    <Link
+      text="{jobReqs>ID}"
+      customData:id="{jobReqs>ID}"
+      press=".onLinkPress"
+      wrapping="true"
+    />
+    <Text
+      text="{jobReqs>title}"
+    />
+  </ColumnListItem>
+
+</core:FragmentDefinition>

@@ -1,0 +1,44 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# TypeScript
+*.tsbuildinfo
+
+# CAP (SAP Cloud Application Programming Model)
+.env
+.env.*
+*.sqlite
+*.db
+/gen/
+/gen/**
+/.build/
+/.build/**
+/.cds/
+/.cds/**
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+
+# Dist
+/dist/
+
+# Others
+.idea/
+*.swp
+
+# Ignore build artifacts
+app/webapp/resources/
+app/webapp/test-resources/
+

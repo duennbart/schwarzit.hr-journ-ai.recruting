@@ -1,0 +1,41 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:f="sap.f"
+  xmlns:customData="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1"
+>
+
+  <f:DynamicPage
+    id="dynamicPage"
+    headerExpanded="true"
+    showFooter="true"
+  >
+    <f:header>
+      <f:DynamicPageHeader>
+        <f:content>
+          <core:Fragment
+            fragmentName="schwarzit.hr.journ.ai.recruiting.view.fragments.App.DynamicPage.FilterBar"
+            type="XML"
+          />
+        </f:content>
+      </f:DynamicPageHeader>
+    </f:header>
+
+    <f:content>
+      <!-- This control embeds the 'Main' and/or 'User' view -->
+      <f:FlexibleColumnLayout
+        id="layout"
+        layout="{appData>/layout}"
+        backgroundDesign="Translucent"
+      />
+    </f:content>
+
+    <!-- <f:footer>
+      <core:Fragment
+        fragmentName="schwarzit.hr.journ.ai.recruiting.view.fragments.App.DynamicPage.Footer"
+        type="XML"
+      />
+    </f:footer> -->
+  </f:DynamicPage>
+
+</core:FragmentDefinition>

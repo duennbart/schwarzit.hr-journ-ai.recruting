@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "es2022",
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "allowJs": true,
+    "strict": true,
+    "strictNullChecks": false,
+    "strictPropertyInitialization": false,
+    "rootDir": "./webapp",
+    "types": [
+      "@sapui5/types",
+      "@types/qunit"
+    ],
+    "paths": {
+      "schwarzit/hr/journ/ai/recruiting/*": ["./webapp/*"],
+      "unit/*": ["./webapp/test/unit/*"],
+      "integration/*": ["./webapp/test/integration/*"]
+    }
+  },
+  "exclude": [
+    "./node_modules/**",
+    "./dist/**"
+  ],
+  "include": ["./webapp/**/*"]
+}

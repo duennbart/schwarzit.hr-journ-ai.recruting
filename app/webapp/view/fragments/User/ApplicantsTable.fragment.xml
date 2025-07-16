@@ -1,0 +1,68 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:customData="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1"
+  core:require="{
+    formatter: 'schwarzit/hr/journ/ai/recruiting/model/formatter'
+  }"
+>
+
+  <Table
+    id="lessons"
+    items="{jobReqs>matches}"
+    itemPress="._onListItemPress"
+    busyIndicatorDelay="500"
+    growing="true"
+    growingScrollToLoad="true"
+    growingThreshold="50"
+  >
+    <columns>
+      <Column
+        width="100px"
+      >
+        <Text text="{i18n>user.table.column.id}" />
+      </Column>
+      <Column>
+        <Text text="{i18n>user.table.column.name}" />
+      </Column>
+      <Column>
+        <Text text="{i18n>user.table.column.score}" />
+      </Column>
+      <Column>
+        <Text text="{i18n>user.table.column.skills}" />
+      </Column>
+    </columns>
+
+    <items>
+      <ColumnListItem>
+        <Text
+          text="{jobReqs>candidate_ID}"
+        />
+        <Link
+          text="{
+            path: 'jobReqs>candidate/name',
+            targetType: 'any'
+          }"
+          customData:id="{jobReqs>candidate_ID}"
+          press=".onCandidatePress"
+        />
+        <Text
+          text="{jobReqs>matchScore}"
+        />
+        <HBox
+          items="{
+            path: 'jobReqs>machtedskills',
+            templateShareable: false
+          }"
+        >
+          <Text
+            class="sapUiTinyMarginEnd"
+            text="{jobReqs>skill/name},"
+          />
+        </HBox>
+      </ColumnListItem>
+    </items>
+
+  </Table>
+
+</core:FragmentDefinition>

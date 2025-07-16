@@ -1,0 +1,165 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:f="sap.f"
+    xmlns:fb="sap.ui.comp.filterbar"
+    xmlns:lib="schwarzit.hr.journ.ai.recruiting.controls"
+    xmlns:customData="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1"
+>
+
+    <lib:ExtendedFilterBar
+        id="filterbar"
+        useToolbar="false"
+        showGoOnFB="false"
+        filterChange="onSearch"
+        showClearOnFB="true"
+        clear="._onClear"
+    >
+        <lib:filterGroupItems>
+            <fb:FilterGroupItem
+                name="reqisitionTitle"
+                entityTypeName="title"
+                label="{i18n>app.filterbar.title}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <SearchField />
+                </fb:control>
+            </fb:FilterGroupItem>
+
+            <!-- <fb:FilterGroupItem
+                name="staffType"
+                entityTypeName="jobCode_ID"
+                label="{i18n>filterbarPositionType}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <MultiComboBox
+                        selectionChange=".onSelectionChange"
+                        items="{
+                            path: 'jobReqs>/StaffTypes',
+                            templateShareable: false
+                        }"
+                    >
+                        <core:Item key="{jobReqs>ID}" text="{jobReqs>text}" />
+                    </MultiComboBox>
+                </fb:control>
+            </fb:FilterGroupItem> -->
+
+            <!-- <fb:FilterGroupItem
+                name="community"
+                entityTypeName="Community"
+                label="{i18n>app.filterbar.community}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <MultiComboBox
+                        selectionChange=".onSelectionChange"
+                        items="{
+                            path: 'jobReqs>/CommunitiesLists',
+                            templateShareable: false
+                        }"
+                    >
+                        <core:Item key="{jobReqs>ID}" text="{jobReqs>text}" />
+                    </MultiComboBox>
+                </fb:control>
+            </fb:FilterGroupItem> -->
+
+            <!-- <fb:FilterGroupItem
+                name="schoolunitName"
+                entityTypeName="SchoolUnit"
+                label="{i18n>app.filterbar.schoolunit}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <MultiComboBox
+                        selectionChange=".onSelectionChange"
+                        items="{
+                            path: 'jobReqs>/SchoolunitsLists',
+                            templateShareable: false
+                        }"
+                    >
+                        <core:Item key="{jobReqs>ID}" text="{jobReqs>text}" />
+                    </MultiComboBox>
+                </fb:control>
+            </fb:FilterGroupItem> -->
+
+            <!-- <fb:FilterGroupItem
+                name="schoolbuilding"
+                entityTypeName="School"
+                label="{i18n>filterbarSchool}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <MultiComboBox
+                        selectionChange=".onSelectionChange"
+                        items="{
+                            path: 'jobReqs>/SchoolbuildingsLists',
+                            templateShareable: false
+                        }"
+                    >
+                        <core:Item key="{jobReqs>ID}" text="{jobReqs>text}" />
+                    </MultiComboBox>
+                </fb:control>
+            </fb:FilterGroupItem> -->
+
+            <!-- <fb:FilterGroupItem
+                name="className"
+                entityTypeName="Class"
+                label="{i18n>filterbarClass}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <MultiComboBox
+                        selectionChange=".onSelectionChange"
+                        items="{
+                            path: 'jobReqs>/SchoolclassesLists',
+                            templateShareable: false
+                        }"
+                    >
+                        <core:Item key="{jobReqs>ID}" text="{jobReqs>text}" />
+                    </MultiComboBox>
+                </fb:control>
+            </fb:FilterGroupItem> -->
+
+            <!-- <fb:FilterGroupItem
+                name="status"
+                entityTypeName="status_ID"
+                label="{i18n>filterbarStatus}"
+                groupName="Group1"
+                visibleInFilterBar="true"
+            >
+                <fb:control>
+                    <MultiComboBox
+                        selectionChange=".onSelectionChange"
+                        items="{
+                            path: 'jobReqs>/StatusTypes',
+                            templateShareable: false,
+                            filters: [{
+                              path: 'visible', operator: 'EQ', value1: 'true'
+                            }, {
+                              path: 'ID', operator: 'NE', value1: '800'
+                            }]
+                        }"
+                    >
+                        <core:Item
+                            key="{jobReqs>ID}"
+                            text="{
+                                path: 'jobReqs>ID',
+                                formatter: 'libFormatter.getStatusText'
+                            }"
+                        />
+                    </MultiComboBox>
+                </fb:control>
+            </fb:FilterGroupItem> -->
+
+        </lib:filterGroupItems>
+    </lib:ExtendedFilterBar>
+
+</core:FragmentDefinition>
