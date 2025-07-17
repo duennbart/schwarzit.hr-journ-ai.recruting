@@ -19,7 +19,7 @@ const { db } = require('@sap/cds');
 async function isMatch(
   skill_id_1: String,
   skill_id_2: String
-): Promise<boolean> {
+): Promise<{ isMatch: boolean; similarityScore: number }> {
   const result = await SELECT.one.from(
     `jobReqService.SkillCosineSimilarity(skill_id_1:'${skill_id_1}',skill_id_2:'${skill_id_2}')`
   );
@@ -27,7 +27,7 @@ async function isMatch(
     `Cosine similarity between skills ${skill_id_1} and ${skill_id_2}:`,
     result.COSINE_SIMILARITY
   );
-  return result.COSINE_SIMILARITY > 0.7; // Example threshold
+  return {isMatch: result.COSINE_SIMILARITY > 0.7 ? true : false, similarityScore: result.COSINE_SIMILARITY}; // Example threshold
 }
 
 export default async (srv: Service): Promise<void> => {
@@ -41,7 +41,6 @@ export default async (srv: Service): Promise<void> => {
       await DELETE.from(Skills);
       await DELETE.from(JobRequisitionsSkills);
       await DELETE.from(CandidateSkills);
-      await DELETE.from(JobRequisitionsMatches);
 
       const jobRequisitions = await SELECT.from(JobRequisition);
       const candidates = await SELECT.from(Candidate);
@@ -232,6 +231,7 @@ export default async (srv: Service): Promise<void> => {
   });
 
   async function matchCandidatesJobRequisition() {
+    await DELETE.from(JobRequisitionsMatches);
     console.log("Calculating matches for job requisitions...");
 
     const jobRequisitions = await SELECT.from(JobRequisition);
@@ -273,12 +273,15 @@ export default async (srv: Service): Promise<void> => {
         );
         // Find matched skills by calling  isMatch function
         const matchedSkillIds = [];
+        const matchedSkillObjs = [];
         for (const candidateSkillId of candidateSkillIds) {
           for (const requiredSkillId of requiredSkillIds) {
+            const isMatchResult = await isMatch(String(candidateSkillId), String(requiredSkillId));
             if (
-              await isMatch(String(candidateSkillId), String(requiredSkillId))
+              isMatchResult.isMatch
             ) {
               matchedSkillIds.push(String(candidateSkillId));
+              matchedSkillObjs.push({skill_ID: String(candidateSkillId), similarityScore: isMatchResult.similarityScore});
             }
           }
         }
@@ -304,7 +307,7 @@ export default async (srv: Service): Promise<void> => {
           jobRequisitionId: jobRequisition.ID,
           candidateId: candidate.ID,
           matchScore: matchingScore,
-          matchedSkills: matchedSkills,
+          matchedSkills: matchedSkillObjs,
         });
         // insert job requisition matches
       }
@@ -326,7 +329,8 @@ export default async (srv: Service): Promise<void> => {
         for (const skill of match.matchedSkills) {
           await INSERT.into(MatchedSkills).entries({
             JobRequisitionsMatches_ID: jobReqMatchResultId,
-            skill: skill,
+            skill: {ID: skill.skill_ID},
+            similarityScore: skill.similarityScore
           });
         }
       }

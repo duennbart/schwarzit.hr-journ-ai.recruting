@@ -53,4 +53,5 @@ entity JobRequisitionsMatches : cuid, managed {
 entity MatchedSkills : cuid, managed {
     key JobRequisitionsMatches : Association to JobRequisitionsMatches;
     key skill                  : Association to Skills;
+        similarityScore        : Double;
 }
