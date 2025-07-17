@@ -34,8 +34,8 @@ entity JobRequisitions : cuid {
     description : LargeString;
     skills      : Composition of many JobRequisitionsSkills
                       on skills.jobRequisition = $self;
-    matches     : Composition of many JobRequisitionsMatches
-                      on matches.jobRequisition = $self;
+    matches: Association to CandidateJobRequisitionMatchScore
+        on matches.JobRequisitionId = $self.ID;
 
 }
 
@@ -44,21 +44,19 @@ entity JobRequisitionsSkills : cuid, managed {
     key skill          : Association to Skills;
 }
 
-entity JobRequisitionsMatches : cuid, managed {
-    jobRequisition : Association to JobRequisitions;
-    candidate      : Association to Candidates;
-    matchScore     : Double;
-    machtedskills  : Composition of many MatchedSkills
-                         on machtedskills.JobRequisitionsMatches = $self;
-}
-
-entity MatchedSkills : cuid, managed {
-    key JobRequisitionsMatches : Association to JobRequisitionsMatches;
-    key skill                  : Association to Skills;
-}
 
 
 
+
+
+entity JobRequisitionsSkillCount as select from JobRequisitionsSkills as jrs
+    join Skills as s
+        on s.ID = jrs.skill.ID
+    {
+        jrs.jobRequisition.ID as JobRequisitionId : UUID,
+        count(s.ID) as JobReqSkillCount
+    }
+    group by jrs.jobRequisition.ID;
 
 entity CandidateSkillMatches as
     select from JobRequisitionsSkills as jrs
@@ -93,3 +91,34 @@ entity CandidateSkillMatches as
         ms.name,
         ms2.name;
 
+
+
+entity CandidateSkillMatchSummary as
+    select from CandidateSkillMatches as csm
+    {
+        csm.JobRequisitionId,
+        csm.CandidateID,
+        count( csm.skill_ID) as CandidatSkillCount,
+      
+       
+    }
+    group by
+        csm.JobRequisitionId,
+        csm.CandidateID
+        ;
+
+entity CandidateJobRequisitionMatchScore as select from CandidateSkillMatchSummary as csms
+    join JobRequisitionsSkillCount as jrsc
+        on csms.JobRequisitionId = jrsc.JobRequisitionId
+    {
+        csms.JobRequisitionId as JobRequisitionId : UUID,
+        csms.CandidateID as CandidateID : UUID,
+        csms.CandidatSkillCount as CandidatSkillCount : Integer,
+        jrsc.JobReqSkillCount as JobReqSkillCount : Integer,
+        least(
+            100,
+            cast(csms.CandidatSkillCount as Decimal) / nullif(cast(jrsc.JobReqSkillCount as Decimal), 0) * 100
+        ) as MatchScore : Decimal(5,2),
+        machtedskills : Association to many CandidateSkillMatches
+            on machtedskills.JobRequisitionId = JobRequisitionId and machtedskills.CandidateID = CandidateID
+    };

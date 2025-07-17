@@ -4,8 +4,8 @@ using {
   skill.matching.Skills,
   skill.matching.JobRequisitionsSkills,
   skill.matching.CandidateSkills,
-  skill.matching.JobRequisitionsMatches,
-  skill.matching.MatchedSkills,
+  //skill.matching.JobRequisitionsMatches,
+  //skill.matching.MatchedSkills,
   skill.matching.CandidateSkillMatches
 } from '../db/schema';
 
@@ -26,8 +26,8 @@ service jobReqService @(path: 'jobReqs') {
     };
 
   entity JobRequisitionSkillSet                                      as projection on JobRequisitionsSkills;
-  entity MatchedSkillsSet                                            as projection on MatchedSkills;
-  entity JobRequisitionMatchesSet                                    as projection on JobRequisitionsMatches;
+  //entity MatchedSkillsSet                                            as projection on MatchedSkills;
+  //entity JobRequisitionMatchesSet                                    as projection on JobRequisitionsMatches;
   entity CandidateSkillSet                                           as projection on CandidateSkills;
   entity CandidateSkillMatchesSet                                    as projection on CandidateSkillMatches;
 
