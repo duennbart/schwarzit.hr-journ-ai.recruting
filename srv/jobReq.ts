@@ -1,4 +1,3 @@
-
 import cds from '@sap/cds';
 import { Service } from "@sap/cds";
 import { OrchestrationClient } from "@sap-ai-sdk/orchestration";
@@ -11,7 +10,7 @@ const {
   JobRequisitionsMatches,
 } = cds.entities;
 
-import { JobRequisition, Candidate } from "#cds-models/skill/matching";
+import { JobRequisition, Candidate, Skill } from "#cds-models/skill/matching";
 
 const { db } = require('@sap/cds');
 
@@ -47,20 +46,30 @@ export default async (srv: Service): Promise<void> => {
         const extractedJobReqSkillsResponse = await extractSkillsWithLLM(
           descriptionString
         );
-        const jobReqSkillsArray = generateSkillsArray(
-          extractedJobReqSkillsResponse.skills,
-          jobRequisitionObj,
-          "jobReq"
-        );
 
-        const jobReqSkillsInsertResult = await INSERT.into(Skills).entries(
-          jobReqSkillsArray
-        );
-        const jobReqSkillsInsertIDs = [...jobReqSkillsInsertResult];
-        jobRequesitionSkills.push({
-          JobRequisition_ID: jobRequisitionObj.ID,
-          jobReqSkillsInsertIDs: jobReqSkillsInsertIDs,
-        });
+        const { existingSkills, nonExistingSkills } = await separateExistingAndNonExistingSkills(extractedJobReqSkillsResponse.skills);
+
+        if (nonExistingSkills.length > 0) {
+          const jobReqSkillsArray = generateSkillsArray(
+            nonExistingSkills,
+            jobRequisitionObj,
+            "jobReq"
+          );
+
+          const jobReqSkillsInsertResult = await INSERT.into(Skills).entries(
+            jobReqSkillsArray
+          );
+          const jobReqSkillsInsertIDs = [...jobReqSkillsInsertResult];
+          jobRequesitionSkills.push({
+            JobRequisition_ID: jobRequisitionObj.ID,
+            jobReqSkillsInsertIDs: jobReqSkillsInsertIDs,
+          });
+        }
+
+        if (existingSkills.length > 0) {
+          const nmSkillArray = generateNMSkillsArray(existingSkills, jobRequisitionObj, "jobReq");
+          await INSERT.into(JobRequisitionsSkills).entries(nmSkillArray);
+        }
       }
 
       for (const candidatesObj of candidates) {
@@ -68,25 +77,33 @@ export default async (srv: Service): Promise<void> => {
         const extractedCandidateSkillsResponse = await extractSkillsWithLLM(
           cvString
         );
-        const candidateSkillsArray = generateSkillsArray(
-          extractedCandidateSkillsResponse.skills,
-          candidatesObj,
-          "candidate"
-        );
 
-        const candidateSkillsInsertResult = await INSERT.into(Skills).entries(
-          candidateSkillsArray
-        );
-        const candidateSkillsInsertIDs = [...candidateSkillsInsertResult];
-        candidateSkills.push({
-          candidate_ID: candidatesObj.ID,
-          candidateSkillsInsertIDs: candidateSkillsInsertIDs,
-        });
+        const { existingSkills, nonExistingSkills } = await separateExistingAndNonExistingSkills(extractedCandidateSkillsResponse.skills);
+
+        if (nonExistingSkills.length > 0) {
+          const candidateSkillsArray = generateSkillsArray(
+            nonExistingSkills,
+            candidatesObj,
+            "candidate"
+          );
+
+          const candidateSkillsInsertResult = await INSERT.into(Skills).entries(
+            candidateSkillsArray
+          );
+          const candidateSkillsInsertIDs = [...candidateSkillsInsertResult];
+          candidateSkills.push({
+            candidate_ID: candidatesObj.ID,
+            candidateSkillsInsertIDs: candidateSkillsInsertIDs,
+          });
+        }
+
+        if (existingSkills.length > 0) {
+          const nmSkillArray = generateNMSkillsArray(existingSkills, candidatesObj, "candidate");
+          await INSERT.into(CandidateSkills).entries(nmSkillArray);
+        }
+
+
       }
-
-      //Ergebnisse
-      //const jobReqMatches = [{}, {}];
-      //await INSERT.into(JobRequisitionsMatches).entries(jobReqMatches);
 
       console.log();
     } catch (error) {
@@ -294,5 +311,62 @@ export default async (srv: Service): Promise<void> => {
     }
 
     return skillsArray;
+  }
+
+  function generateNMSkillsArray(
+    skills: Skill[],
+    targetObj: JobRequisition | Candidate,
+    target: string
+  ) {
+    const nmSkillsArray = [];
+    for (const skill of skills) {
+      let nmSkillObj;
+
+      switch (target) {
+        case "jobReq":
+          nmSkillObj = {
+            skill_ID: skill.ID,
+            jobRequisition_ID: targetObj.ID,
+          };
+          break;
+        case "candidate":
+          nmSkillObj = {
+            skill_ID: skill.ID,
+            candidate_ID: targetObj.ID,
+          };
+          break;
+        default:
+          break;
+      }
+
+      nmSkillsArray.push(nmSkillObj);
+    }
+
+    return nmSkillsArray;
+  }
+
+  async function separateExistingAndNonExistingSkills(toBeCheckedSkills: string[]) {
+    const existingSkills: Skill[] = [];
+    const nonExistingSkills: string[] = [];
+
+    const whereExpression = {
+      name: { in: toBeCheckedSkills }
+    };
+    const skills = await SELECT.from(Skills).where(whereExpression);
+
+    for (const skill of skills) {
+      if (skill.name) {
+        existingSkills.push(skill);
+      }
+    }
+
+    for (const skillName of toBeCheckedSkills) {
+      const isExisting = existingSkills.some(skill => skill.name === skillName);
+      if (!isExisting) {
+        nonExistingSkills.push(skillName);
+      }
+    }
+
+    return { existingSkills, nonExistingSkills };
   }
 };

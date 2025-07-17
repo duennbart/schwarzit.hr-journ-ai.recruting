@@ -19,3 +19,9 @@ GET {{server}}/odata/v4/jobReqs/CandidateSkillSet
 ### Skills
 # @name Skills_GET
 GET {{server}}/odata/v4/jobReqs/SkillSet
+
+# @name Skills_GET
+GET {{server}}/odata/v4/jobReqs/SkillSet?$expand=candidateSkills
+
+# @name Skills_GET
+GET {{server}}/odata/v4/jobReqs/SkillSet?$expand=jobRequisitionSkills
