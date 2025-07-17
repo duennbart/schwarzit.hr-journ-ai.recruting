@@ -294,7 +294,7 @@ export default async (srv: Service): Promise<void> => {
         // calculate matching score
         const matchingScore =
           requiredSkillIds.length > 0
-            ? (matchedSkillIds.length / requiredSkillIds.length) * 100
+            ? Math.min((matchedSkillIds.length / requiredSkillIds.length),1) * 100
             : 0;
         console.log(
           `Matching score for candidate ${candidate.ID}:`,
