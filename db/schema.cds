@@ -33,8 +33,8 @@ entity JobRequisitions : cuid {
     description : LargeString;
     skills      : Composition of many JobRequisitionsSkills
                       on skills.jobRequisition = $self;
-    matches: Association to CandidateJobRequisitionMatchScore
-        on matches.JobRequisitionId = $self.ID;
+    matches     : Association to many CandidateJobRequisitionMatchScore
+                      on matches.JobRequisitionId = $self.ID;
 
 }
 
@@ -44,20 +44,18 @@ entity JobRequisitionsSkills : cuid, managed {
 }
 
 
-
-
-
-
-entity JobRequisitionsSkillCount as select from JobRequisitionsSkills as jrs
+entity JobRequisitionsSkillCount         as
+    select from JobRequisitionsSkills as jrs
     join Skills as s
         on s.ID = jrs.skill.ID
     {
         jrs.jobRequisition.ID as JobRequisitionId : UUID,
-        count(s.ID) as JobReqSkillCount
+        count(s.ID)           as JobReqSkillCount
     }
-    group by jrs.jobRequisition.ID;
+    group by
+        jrs.jobRequisition.ID;
 
-entity CandidateSkillMatches as
+entity CandidateSkillMatches             as
     select from JobRequisitionsSkills as jrs
     join Skills as ms
         on ms.ID = jrs.skill.ID
@@ -69,16 +67,17 @@ entity CandidateSkillMatches as
         key jrs.jobRequisition.ID as JobRequisitionId        : UUID,
         key mcs.candidate.ID      as CandidateID             : UUID,
         key mcs.skill.ID          as skill_ID                : UUID,
-        skill : Association to Skills on skill.ID = skill_ID,
-        ms.name               as JobRequisitionSkillName : String,
-        max(cosine_similarity(
-            ms.embeddingVector, ms2.embeddingVector
-        ))                    as MaxCosine               : Double,
-        FIRST_VALUE(
-            ms2.name order by cosine_similarity(
+            skill                                            : Association to Skills
+                                                                   on skill.ID = skill_ID,
+            ms.name               as JobRequisitionSkillName : String,
+            max(cosine_similarity(
                 ms.embeddingVector, ms2.embeddingVector
-            ) desc
-        )                     as CandidateSkillName      : String
+            ))                    as MaxCosine               : Double,
+            FIRST_VALUE(
+                ms2.name order by cosine_similarity(
+                    ms.embeddingVector, ms2.embeddingVector
+                ) desc
+            )                     as CandidateSkillName      : String
     }
     where
         cosine_similarity(
@@ -92,35 +91,37 @@ entity CandidateSkillMatches as
         ms2.name;
 
 
-
-entity CandidateSkillMatchSummary as
-    select from CandidateSkillMatches as csm
-    {
+entity CandidateSkillMatchSummary        as
+    select from CandidateSkillMatches as csm {
         csm.JobRequisitionId,
         csm.CandidateID,
-        count( csm.skill_ID) as CandidatSkillCount,
-      
-       
+        count(csm.skill_ID) as CandidatSkillCount,
+
+
     }
     group by
         csm.JobRequisitionId,
-        csm.CandidateID
-        ;
+        csm.CandidateID;
 
-entity CandidateJobRequisitionMatchScore as select from CandidateSkillMatchSummary as csms
+entity CandidateJobRequisitionMatchScore as
+    select from CandidateSkillMatchSummary as csms
     join JobRequisitionsSkillCount as jrsc
         on csms.JobRequisitionId = jrsc.JobRequisitionId
     {
-        key csms.JobRequisitionId as JobRequisitionId : UUID,
-        key csms.CandidateID as CandidateID : UUID,
-        csms.CandidatSkillCount as CandidatSkillCount : Integer,
-        jrsc.JobReqSkillCount as JobReqSkillCount : Integer,
-        least(
-            100,
-            cast(csms.CandidatSkillCount as Decimal) / nullif(cast(jrsc.JobReqSkillCount as Decimal), 0) * 100
-        ) as matchScore : Decimal(5,2),
-        machtedskills : Association to many CandidateSkillMatches
-            on machtedskills.JobRequisitionId = JobRequisitionId and machtedskills.CandidateID = CandidateID,
-        candidate : Association to Candidates
-            on candidate.ID = CandidateID
+        key csms.JobRequisitionId   as JobRequisitionId   : UUID,
+        key csms.CandidateID        as candidate_ID       : UUID,
+            csms.CandidatSkillCount as CandidatSkillCount : Integer,
+            jrsc.JobReqSkillCount   as JobReqSkillCount   : Integer,
+            least(
+                100, cast ( csms.CandidatSkillCount as Decimal) / nullif(
+                    cast(
+                        jrsc.JobReqSkillCount as Decimal
+                    ), 0
+                ) * 100
+            )                       as matchScore         : Decimal(5, 2),
+            machtedskills                                 : Association to many CandidateSkillMatches
+                                                                on  machtedskills.JobRequisitionId = JobRequisitionId
+                                                                and machtedskills.CandidateID      = candidate_ID,
+            candidate                                     : Association to Candidates
+                                                                on candidate.ID = candidate_ID
     };
