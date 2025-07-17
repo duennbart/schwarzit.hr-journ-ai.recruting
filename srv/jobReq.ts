@@ -37,6 +37,12 @@ export default async (srv: Service): Promise<void> => {
    */
   srv.on("updateCandidates", async (): Promise<boolean> => {
     try {
+      //Clean Up before run
+      await DELETE.from(Skills);
+      await DELETE.from(JobRequisitionsSkills);
+      await DELETE.from(CandidateSkills);
+      await DELETE.from(JobRequisitionsMatches);
+
       const jobRequisitions = await SELECT.from(JobRequisition);
       const candidates = await SELECT.from(Candidate);
       const jobRequesitionSkills = [];
