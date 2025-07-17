@@ -9,7 +9,7 @@ GET  {{server}}{{service}}/jobReqs/SkillCosineSimilarity(skill_id_1='1',skill_id
 
 
 ### Retrieve job requisitions with their matched skills
-GET  {{server}}{{service}}/jobReqs/JobRequisitionSet?$expand=matches($expand=machtedskills)
+GET  {{server}}{{service}}/jobReqs/JobRequisitionSet('504660')?$expand=matches($expand=candidate,machtedskills($expand=skill))
 
 ### test action caluclateMatches
 ### Call calculateMatches action for a specific JobRequisition (e.g., id='J1')

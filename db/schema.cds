@@ -5,7 +5,6 @@ using {
     cuid,
 } from '@sap/cds/common';
 
-
 entity Skills : cuid, managed {
     name                 : String(100) not null;
     jobRequisitionSkills : Composition of many JobRequisitionsSkills
@@ -67,9 +66,10 @@ entity CandidateSkillMatches as
     join Skills as ms2
         on mcs.skill.ID = ms2.ID
     {
-        jrs.jobRequisition.ID as JobRequisitionId        : UUID,
-        mcs.candidate.ID      as CandidateID             : UUID,
-        mcs.skill.ID          as skill_ID                : UUID,
+        key jrs.jobRequisition.ID as JobRequisitionId        : UUID,
+        key mcs.candidate.ID      as CandidateID             : UUID,
+        key mcs.skill.ID          as skill_ID                : UUID,
+        skill : Association to Skills on skill.ID = skill_ID,
         ms.name               as JobRequisitionSkillName : String,
         max(cosine_similarity(
             ms.embeddingVector, ms2.embeddingVector
@@ -111,14 +111,16 @@ entity CandidateJobRequisitionMatchScore as select from CandidateSkillMatchSumma
     join JobRequisitionsSkillCount as jrsc
         on csms.JobRequisitionId = jrsc.JobRequisitionId
     {
-        csms.JobRequisitionId as JobRequisitionId : UUID,
-        csms.CandidateID as CandidateID : UUID,
+        key csms.JobRequisitionId as JobRequisitionId : UUID,
+        key csms.CandidateID as CandidateID : UUID,
         csms.CandidatSkillCount as CandidatSkillCount : Integer,
         jrsc.JobReqSkillCount as JobReqSkillCount : Integer,
         least(
             100,
             cast(csms.CandidatSkillCount as Decimal) / nullif(cast(jrsc.JobReqSkillCount as Decimal), 0) * 100
-        ) as MatchScore : Decimal(5,2),
+        ) as matchScore : Decimal(5,2),
         machtedskills : Association to many CandidateSkillMatches
-            on machtedskills.JobRequisitionId = JobRequisitionId and machtedskills.CandidateID = CandidateID
+            on machtedskills.JobRequisitionId = JobRequisitionId and machtedskills.CandidateID = CandidateID,
+        candidate : Association to Candidates
+            on candidate.ID = CandidateID
     };
