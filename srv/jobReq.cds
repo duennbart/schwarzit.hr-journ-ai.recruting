@@ -12,10 +12,7 @@ using {
 service jobReqService @(path: 'jobReqs') {
 
   entity JobRequisitionSet                                           as projection on JobRequisitions
-    actions {
-      // bound actions/functions
-      action calculateMatches();
-    };
+
 
   entity CandidateSet                                                as projection on Candidates;
 
