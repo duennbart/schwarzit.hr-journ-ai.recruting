@@ -1,0 +1,629 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+X-Correlation-ID: 145f45f5-a7ed-4d57-beaf-39d24d8e152c
+OData-Version: 4.0
+Content-Type: application/json; charset=utf-8
+Content-Length: 32446
+Date: Thu, 17 Jul 2025 19:34:42 GMT
+Connection: close
+
+{
+  "@odata.context": "$metadata#JobRequisitionSet/$entity",
+  "ID": "504660",
+  "description": "<div><div style='padding: 10px 0px;border: 1px solid transparent;'><div style='font-size:16px;word-wrap: break-word;'><H2 style='font-size: 1em; margin: 0px'><u>What will you do?</u></H2>&#13;</div><div><ul style=\"margin-top: 0cm; margin-bottom: 0cm;\" type=\"disc\"><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Gemeinsam mit deinen Teamkollegen sorgst du für eine gepflegte Filiale und ein rundum gelungenes Einkaufserlebnis für unsere Kunden</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Ob bei der Verräumung und ansprechender Präsentation der Ware, beim Backen oder beim Kassieren mit unseren modernen Kassensystemen (teilweise Self-Check-Out-Kassen): Du packst an und bist mit vollem Einsatz dabei</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Du prüfst den Wareneingang, unterstützt bei Inventurarbeiten und stehst unseren Kunden mit Rat und Tat zur Verfügung</li></ul><p><span style=\"font-size: 12.0pt; line-height: 115%; font-family: Aptos, sans-serif;\">Außerdem übernimmst du Lager- und Reinigungsarbeiten</span></p></div></div><div style='padding: 10px 0px;border: 1px solid transparent;'><div style='font-size:16px;word-wrap: break-word;'><H2 style='font-size: 1em; margin: 0px'><u>What will you need?</u></H2>&#13;</div><div><ul style=\"margin-top: 0cm; margin-bottom: 0cm;\" type=\"disc\"><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Lust auf die dynamische Welt des Handels, gerne auch als Quereinsteiger</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Schnelle und effiziente Arbeitsweise</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Teamgeist, Freundlichkeit und Spaß am Umgang mit Menschen</li></ul><p><span style=\"font-size: 12.0pt; line-height: 115%; font-family: Aptos, sans-serif;\">Zuverlässigkeit und Bereitschaft zur Arbeit in flexiblen Schichtmodellen</span></p></div></div><div style='padding: 10px 0px;border: 1px solid transparent;'><div style='font-size:16px;word-wrap: break-word;'><H2 style='font-size: 1em; margin: 0px'><u>What do we offer?</u></H2>&#13;</div><div><ul style=\"margin-top: 0cm; margin-bottom: 0cm;\" type=\"disc\"><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Übertariflicher <a href=\"https://jobs.lidl.de/lidl-als-arbeitgeber/mindesteinstiegslohn\">Mindesteinstiegslohn</a> sowie Urlaubs- und Weihnachtsgeld</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Bezahlte Überstunden bei minutengenauer Zeiterfassung</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Unbefristeter Arbeitsvertrag und 6 Wochen Urlaub/Jahr</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Weitere Leistungen gemäß Tarifvertrag (Zuschläge, Sonderurlaub, u.v.m.)</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Tarifliche Altersvorsorge</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Intensive Einarbeitung mit Begleitung durch einen persönlichen Paten</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Aufstiegschancen und Perspektiven z. B. als Vertretungskraft oder <a href=\"https://jobs.lidl.de/berufseinsteiger-berufserfahrene/verkauf/informationen-stellvertretender-filialleiter\">stellvertretender Filialleiter</a></li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Vielfältige betriebliche Gesundheitsangebote und exklusive Sonderkonditionen bei ausgewählten Fitnessanbietern deutschlandweit</li><li style=\"margin-top: 0cm; margin-right: 0cm; margin-bottom: 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Vergünstigtes Deutschlandticket </li></ul><p style=\"margin: 0cm 0cm 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\"><br />Wir legen Wert darauf, dass sich dein Einstieg bei uns lohnt! Mit attraktiven Benefits und einer Unternehmenskultur, die auf Zutrauen, Vielfalt und ein transparentes Gehaltssystem unabhängig vom Geschlecht setzt.<br /> </p><p style=\"margin: 0cm 0cm 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Hört sich gut an? Dann lass bald von dir hören!<br /> </p><p style=\"margin: 0cm 0cm 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">So wirst du Teil von #teamlidl:<br />Wir benötigen kein Anschreiben von dir. Klick einfach auf „Jetzt bewerben“ und folge den weiteren Schritten. Wir freuen uns auf dich!<br /> </p><p style=\"margin: 0cm 0cm 8pt; line-height: 115%; font-size: 12pt; font-family: Aptos, sans-serif;\">Wenn deine Wunschposition mehrfach ausgeschrieben ist, bewirb dich bitte nur für deine bevorzugte Filiale. Wenn uns deine Bewerbung grundsätzlich überzeugt, tauschen wir uns zu einem späteren Zeitpunkt über mögliche alternative Einsatzorte aus.</p></div></div></div>",
+  "title": "Hackathon: Verkäufer Teilzeit (m/w/d)",
+  "matches": [
+    {
+      "ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+      "candidate_ID": "faa081c5-1471-459c-9ef9-8d05a63f4c66",
+      "createdAt": "2025-07-17T19:31:16.754Z",
+      "createdBy": "anonymous",
+      "jobRequisition_ID": "504660",
+      "matchScore": 63.63636363636363,
+      "modifiedAt": "2025-07-17T19:31:16.754Z",
+      "modifiedBy": "anonymous",
+      "candidate": {
+        "ID": "faa081c5-1471-459c-9ef9-8d05a63f4c66",
+        "createdAt": "2025-07-16T14:38:56.675Z",
+        "createdBy": "system",
+        "cv": "**Martin Testmann**\n\n**Martin.testmann@mail.schwarz**\n\n**Erfahrener Einzelhandelsmitarbeiter mit Fokus auf Kundenzufriedenheit**\n\n**Zusammenfassung**\n\nEngagierter und kundenorientierter Einzelhandelsmitarbeiter mit umfassender Erfahrung in der Warenpräsentation, Kassenbedienung und Filialpflege. Nachweisliche Fähigkeit, ein positives Einkaufserlebnis für Kunden zu schaffen und gleichzeitig effizient im Team zu arbeiten. Verfügt über fundierte Kenntnisse im Wareneingang und bei Inventurarbeiten. Zuverlässig, flexibel und bereit zur Arbeit in Schichtmodellen, um die dynamischen Anforderungen des Handels zu erfüllen. Stets motiviert, aktiv zum Erfolg der Filiale beizutragen und sich weiterzuentwickeln.\n\n**Schlüsselqualifikationen**\n\n* **Kundenorientierung:** Beratung und Unterstützung von Kunden zur Sicherstellung eines exzellenten Einkaufserlebnisses.\n* **Warenmanagement:** Effizientes Verräumen und ansprechende Präsentation von Produkten, Wareneingangsprüfung.\n* **Kassensysteme:** Sicherer Umgang mit modernen Kassensystemen (inkl. Self-Check-Out-Kassen) und präzises Kassieren.\n* **Filialpflege:** Verantwortlich für Ordnung, Sauberkeit und die allgemeine Attraktivität der Verkaufsfläche.\n* **Teamfähigkeit:** Effektive Zusammenarbeit mit Kollegen zur Erreichung gemeinsamer Ziele.\n* **Organisation & Effizienz:** Schnelle und strukturierte Arbeitsweise, auch bei Inventurarbeiten.\n* **Flexibilität:** Bereitschaft zur Arbeit in flexiblen Schichtmodellen.",
+        "modifiedAt": "2025-07-16T14:38:56.675Z",
+        "modifiedBy": "system",
+        "name": "CV Martin Testmann.docx"
+      },
+      "machtedskills": [
+        {
+          "ID": "4f1e8f43-2361-4fa0-a8ca-b4cf7d23a43c",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.8239398497268688,
+          "skill_ID": "5b51bade-bf5a-42fe-9a40-da10a54bd5c9",
+          "skill": {
+            "ID": "5b51bade-bf5a-42fe-9a40-da10a54bd5c9",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Filialpflege"
+          }
+        },
+        {
+          "ID": "0e4e062e-a16f-4d0b-a471-eb73632c692b",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.8072678707345254,
+          "skill_ID": "36301106-1428-4e60-ad83-816ffc0bc0e7",
+          "skill": {
+            "ID": "36301106-1428-4e60-ad83-816ffc0bc0e7",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Organisation & Effizienz"
+          }
+        },
+        {
+          "ID": "f4689d4a-b6af-421f-801a-3156dab488b1",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.8166204062314597,
+          "skill_ID": "3127a89b-1060-47d1-82bf-d9c2bb0205c9",
+          "skill": {
+            "ID": "3127a89b-1060-47d1-82bf-d9c2bb0205c9",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Teamfähigkeit"
+          }
+        },
+        {
+          "ID": "a07565a8-06da-4d73-adda-59e6f9a20b05",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7059360021979275,
+          "skill_ID": "109be996-12bb-4f43-8a2c-e7f834564f0e",
+          "skill": {
+            "ID": "109be996-12bb-4f43-8a2c-e7f834564f0e",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Kundenorientierung"
+          }
+        },
+        {
+          "ID": "b556c8c9-ba8e-4167-9fbb-4afa08006513",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7927078476031754,
+          "skill_ID": "695f85aa-42f0-4b71-aa2d-63859b8ab568",
+          "skill": {
+            "ID": "695f85aa-42f0-4b71-aa2d-63859b8ab568",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Kassensysteme"
+          }
+        },
+        {
+          "ID": "241ea04a-ae5a-4c1a-a297-c7d2b496f471",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7946708205397417,
+          "skill_ID": "678d7709-ff3f-4257-aa4a-6c63a72b6f8c",
+          "skill": {
+            "ID": "678d7709-ff3f-4257-aa4a-6c63a72b6f8c",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Warenmanagement"
+          }
+        },
+        {
+          "ID": "2fd70071-545e-4e8a-9b65-80ad7f606907",
+          "JobRequisitionsMatches_ID": "e2173002-a473-443b-a85b-9d0fd67954a9",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9979205956850938,
+          "skill_ID": "58778ef8-67f0-4926-8449-0e343daeb04c",
+          "skill": {
+            "ID": "58778ef8-67f0-4926-8449-0e343daeb04c",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Flexibilität"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "a9b64c18-20b6-4996-8f8c-3458bfb55593",
+      "candidate_ID": "9472d1f9-2e2b-47a4-b837-ca9290b92d6b",
+      "createdAt": "2025-07-17T19:31:16.754Z",
+      "createdBy": "anonymous",
+      "jobRequisition_ID": "504660",
+      "matchScore": 27.27272727272727,
+      "modifiedAt": "2025-07-17T19:31:16.754Z",
+      "modifiedBy": "anonymous",
+      "candidate": {
+        "ID": "9472d1f9-2e2b-47a4-b837-ca9290b92d6b",
+        "createdAt": "2025-07-16T14:38:56.698Z",
+        "createdBy": "system",
+        "cv": "**Claudia Mustertest**\n\n**Claudia.mustertest@mail.schwarz**\n\n**Motivierter Quereinsteiger mit Talent für Administration und Zahlen**\n\n**Zusammenfassung**\n\nHochmotivierter **Quereinsteiger** mit **erster Berufserfahrung** in administrativen Tätigkeiten und einer **starken Affinität für Zahlen und strukturierte Prozesse**. Bereit, sich mit großer Lernbereitschaft und Engagement in die **vielfältigen Aufgaben des Personalwesens** einzuarbeiten. Bringt eine **schnelle Auffassungsgabe**, **zuverlässige Arbeitsweise** und **ausgeprägten Teamgeist** mit. Sicher im Umgang mit **MS Office** und bereit, aktiv bei der **Bearbeitung von Personalunterlagen**, der **Prüfung der Arbeitszeiterfassung** und der **Aufbereitung von Kennzahlen** zu unterstützen. Sucht eine Position, in der **wechselnde Aufgaben** und eine **serviceorientierte Haltung** gefragt sind.\n\n**Schlüsselqualifikationen**\n\n* **Lernbereitschaft:** Hohe Motivation, sich schnell in neue Personalprozesse und -systeme einzuarbeiten.\n* **Organisationsgeschick:** Strukturierte und zuverlässige Herangehensweise an Aufgaben.\n* **Zahlenverständnis:** Begabung im Umgang mit Daten und Kennzahlen.\n* **MS Office:** Solide Grundkenntnisse und Bereitschaft zur Vertiefung.\n* **Teamfähigkeit & Kommunikation:** Freude an der Zusammenarbeit und effektiver Austausch mit Kollegen.\n* **Flexibilität:** Anpassungsfähig an wechselnde Aufgabenbereiche und Anforderungen.\n* **Proaktive Arbeitsweise:** Engagement und Eigeninitiative bei der Unterstützung administrativer Abläufe.",
+        "modifiedAt": "2025-07-16T14:38:56.698Z",
+        "modifiedBy": "system",
+        "name": "CV Claudia Mustertest.docx"
+      },
+      "machtedskills": [
+        {
+          "ID": "89f3c0db-b06d-4297-8f6f-1c733eaa349c",
+          "JobRequisitionsMatches_ID": "a9b64c18-20b6-4996-8f8c-3458bfb55593",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9981411912292216,
+          "skill_ID": "97c9c811-3cf5-4ce2-b652-f2689b857cba",
+          "skill": {
+            "ID": "97c9c811-3cf5-4ce2-b652-f2689b857cba",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Flexibility"
+          }
+        },
+        {
+          "ID": "f36cde8c-7ee5-4024-950d-f8cfa0337873",
+          "JobRequisitionsMatches_ID": "a9b64c18-20b6-4996-8f8c-3458bfb55593",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.999038964927429,
+          "skill_ID": "458f4e2b-1f8e-43d5-8fe4-27dea828eb1e",
+          "skill": {
+            "ID": "458f4e2b-1f8e-43d5-8fe4-27dea828eb1e",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Reliability"
+          }
+        },
+        {
+          "ID": "053436fb-052f-4b93-81cd-79e9c29c2824",
+          "JobRequisitionsMatches_ID": "a9b64c18-20b6-4996-8f8c-3458bfb55593",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9991620151772269,
+          "skill_ID": "3368181b-f2c7-4f1c-9c30-058082715b6f",
+          "skill": {
+            "ID": "3368181b-f2c7-4f1c-9c30-058082715b6f",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Teamwork"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "a1d97067-70fa-4b44-885c-cee6a8a6112a",
+      "candidate_ID": "ed0fd283-ebc9-4a5b-a4ae-4b0f58f97bf6",
+      "createdAt": "2025-07-17T19:31:16.754Z",
+      "createdBy": "anonymous",
+      "jobRequisition_ID": "504660",
+      "matchScore": 9.090909090909092,
+      "modifiedAt": "2025-07-17T19:31:16.754Z",
+      "modifiedBy": "anonymous",
+      "candidate": {
+        "ID": "ed0fd283-ebc9-4a5b-a4ae-4b0f58f97bf6",
+        "createdAt": "2025-07-16T14:38:56.718Z",
+        "createdBy": "system",
+        "cv": "Lena Beispieldaten\n\nLena.beispieldaten@mail.schwarz\n\n**Erfahrener Sachbearbeiter Personal mit kaufmännischer Expertise**\n\n**Zusammenfassung**\n\nEngagierter und **strukturierter Sachbearbeiter im Personalwesen** mit **abgeschlossener kaufmännischer Ausbildung** und **mehrjähriger Berufserfahrung**. Spezialisiert auf die **reibungslose Abwicklung von Personalprozessen**, die **Aufbereitung personalrelevanter Berichte und Kennzahlen** sowie die **Prüfung und Bearbeitung der Arbeitszeiterfassung**. Versiert in der **Erstellung von Personalunterlagen (Arbeitsverträge, Zeugnisse)** und im Umgang mit **MS Office**. Besitzt eine **schnelle Auffassungsgabe**, **gutes Zahlenverständnis** und zeichnet sich durch **Kommunikationsstärke** und **Teamgeist** aus. Motiviert, einen signifikanten Beitrag zum operativen Erfolg zu leisten und die Filialen administrativ zu entlasten.\n\n**Schlüsselqualifikationen**\n\n* **Personaladministration:** Umfassende Kenntnisse in der Bearbeitung von Personalprozessen, von der Zeiterfassung bis zur Dokumentenerstellung.\n* **Datenmanagement:** Präzise Aufbereitung und Meldung von personalrelevanten Berichten und Kennzahlen.\n* **Büromanagement:** Routinierter Umgang mit allen administrativen Aufgaben und Büroabläufen.\n* **MS Office:** Fortgeschrittene Kenntnisse in Word, Excel und Outlook.\n* **Organisationsfähigkeit:** Engagierte, strukturierte und zuverlässige Arbeitsweise.\n* **Analytische Fähigkeiten:** Schnelle Auffassungsgabe und ausgeprägtes Zahlenverständnis.\n* **Serviceorientierung:** Hohe Dienstleistungsbereitschaft und Kommunikationsstärke im Umgang mit internen Partnern.",
+        "modifiedAt": "2025-07-16T14:38:56.718Z",
+        "modifiedBy": "system",
+        "name": "CV Lena Beispieldaten.docx"
+      },
+      "machtedskills": [
+        {
+          "ID": "194eaf26-6384-4e06-9218-e303cde77f5b",
+          "JobRequisitionsMatches_ID": "a1d97067-70fa-4b44-885c-cee6a8a6112a",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9991620151772269,
+          "skill_ID": "3368181b-f2c7-4f1c-9c30-058082715b6f",
+          "skill": {
+            "ID": "3368181b-f2c7-4f1c-9c30-058082715b6f",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Teamwork"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "a6b2cc83-9fce-43c2-8e7f-464d184934fd",
+      "candidate_ID": "9754991c-8944-4236-be61-c311f05315d1",
+      "createdAt": "2025-07-17T19:31:16.754Z",
+      "createdBy": "anonymous",
+      "jobRequisition_ID": "504660",
+      "matchScore": 36.36363636363637,
+      "modifiedAt": "2025-07-17T19:31:16.754Z",
+      "modifiedBy": "anonymous",
+      "candidate": {
+        "ID": "9754991c-8944-4236-be61-c311f05315d1",
+        "createdAt": "2025-07-16T14:38:56.738Z",
+        "createdBy": "system",
+        "cv": "**Tobias Systemcheck**\n\n**Tobias.systemcheck@mail.schwarz**\n\n**Motivierter Quereinsteiger mit starkem Servicedrang**\n\n**Zusammenfassung**\n\nHochmotivierter und freundlicher Quereinsteiger mit ausgeprägtem Teamgeist und einer schnellen Auffassungsgabe, der eine neue berufliche Herausforderung im dynamischen Einzelhandel sucht. Bringt eine natürliche Freundlichkeit und Freude am Umgang mit Menschen mit, gepaart mit hoher Zuverlässigkeit und der Bereitschaft, sich engagiert in alle Filialabläufe einzuarbeiten. Bereit, aktiv anzupacken, ob beim Verräumen von Waren, Backen, Kassieren oder bei Reinigungsarbeiten, um ein positives Einkaufsumfeld zu schaffen.\n\n**Schlüsselqualifikationen**\n\n* **Lernbereitschaft:** Schnelle Einarbeitung in neue Aufgaben und Prozesse im Einzelhandel.\n* **Kundenfreundlichkeit:** Ausgeprägte Serviceorientierung und Spaß am direkten Kundenkontakt.\n* **Teamgeist:** Engagierte Zusammenarbeit und Unterstützung von Kollegen.\n* **Zuverlässigkeit:** Hohe Arbeitsmoral und Verantwortungsbewusstsein bei allen Aufgaben.\n* **Praktische Arbeitsweise:** Bereitschaft zum Anpacken bei allen anfallenden Tätigkeiten (Verräumen, Backen, Reinigen).\n* **Anpassungsfähigkeit:** Flexibel in Bezug auf Aufgaben und Arbeitszeiten (Schichtmodelle).\n* **Kommunikationsstärke:** Offen und klar im Austausch mit Kunden und Kollegen.",
+        "modifiedAt": "2025-07-16T14:38:56.738Z",
+        "modifiedBy": "system",
+        "name": "CV Tobias Systemcheck.docx"
+      },
+      "machtedskills": [
+        {
+          "ID": "0d219c22-952b-40c2-9715-79c7cb635a4b",
+          "JobRequisitionsMatches_ID": "a6b2cc83-9fce-43c2-8e7f-464d184934fd",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7001036574529445,
+          "skill_ID": "938c4888-7dd8-49de-ad9e-76af1a65b2f9",
+          "skill": {
+            "ID": "938c4888-7dd8-49de-ad9e-76af1a65b2f9",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "adaptability"
+          }
+        },
+        {
+          "ID": "5e9194bb-089d-49a3-9926-4c53bddeeecd",
+          "JobRequisitionsMatches_ID": "a6b2cc83-9fce-43c2-8e7f-464d184934fd",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 1,
+          "skill_ID": "2eaa04f1-aca9-4b67-88e1-807e1c20f389",
+          "skill": {
+            "ID": "2eaa04f1-aca9-4b67-88e1-807e1c20f389",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "teamwork"
+          }
+        },
+        {
+          "ID": "38c1ee6d-6949-4078-a793-4d733d5a3f9a",
+          "JobRequisitionsMatches_ID": "a6b2cc83-9fce-43c2-8e7f-464d184934fd",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 1,
+          "skill_ID": "60d24077-6e4e-46b2-82eb-0052b4b969c7",
+          "skill": {
+            "ID": "60d24077-6e4e-46b2-82eb-0052b4b969c7",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "reliability"
+          }
+        },
+        {
+          "ID": "07dad9f0-08dd-46cf-99dd-4d9307c3246e",
+          "JobRequisitionsMatches_ID": "a6b2cc83-9fce-43c2-8e7f-464d184934fd",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7062505903338894,
+          "skill_ID": "04552313-8ab6-49ab-946e-9a85599e2e6b",
+          "skill": {
+            "ID": "04552313-8ab6-49ab-946e-9a85599e2e6b",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "customer orientation"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+      "candidate_ID": "369455f9-7027-4515-937c-e9d787188af2",
+      "createdAt": "2025-07-17T19:31:16.754Z",
+      "createdBy": "anonymous",
+      "jobRequisition_ID": "504660",
+      "matchScore": 63.63636363636363,
+      "modifiedAt": "2025-07-17T19:31:16.754Z",
+      "modifiedBy": "anonymous",
+      "candidate": {
+        "ID": "369455f9-7027-4515-937c-e9d787188af2",
+        "createdAt": "2025-07-16T14:38:56.757Z",
+        "createdBy": "system",
+        "cv": "**Lukas Probenutzer**\n\n**Lukas.probenutzer@mail.schwarz**\n\n**Erfahrener Logistikmitarbeiter mit Fokus auf Effizienz**\n\n**Zusammenfassung**\n\nEngagierter und zuverlässiger Logistikmitarbeiter mit mehrjähriger Erfahrung in der Warenkommissionierung und -bereitstellung in großen Logistikzentren. Versiert in der effizienten Abwicklung von Warenströmen, der Berücksichtigung von Haltbarkeitsdaten sowie der transportsicheren Zusammenstellung von Lieferungen. Teamorientiert und flexibel, bereit zur Arbeit in Schichtmodellen und in gekühlten Umgebungen. Stets bestrebt, die Filialversorgung optimal sicherzustellen und aktiv zum Teamerfolg beizutragen.\n\n**Schlüsselqualifikationen**\n\n* **Logistik & Warenmanagement:** Umfassende Kenntnisse in der Kommissionierung, Verpackung und Bereitstellung von Waren für den Transport.\n* **Frischebereich:** Erfahrung im Umgang mit Kühlware (bis 0°C) und der Einhaltung spezifischer Anforderungen.\n* **Qualitätssicherung:** Sicherstellung der transportsicheren Zusammenstellung unter Berücksichtigung von Haltbarkeit und Beschaffenheit.\n* **Effizienz & Zeitmanagement:** Fähigkeit, Lieferungen termingerecht und präzise vorzubereiten.\n* **Teamfähigkeit:** Engagierte Zusammenarbeit mit Kollegen zur Erreichung gemeinsamer Ziele.\n* **Zuverlässigkeit & Selbstständigkeit:** Hohes Maß an Eigenverantwortung und präziser Arbeitsweise.\n* **Flexibilität:** Bereitschaft zur Schichtarbeit, inklusive Wochenenden.",
+        "modifiedAt": "2025-07-16T14:38:56.757Z",
+        "modifiedBy": "system",
+        "name": "CV Lukas Probenutzer.docx"
+      },
+      "machtedskills": [
+        {
+          "ID": "4b92d4c1-f1ce-47dc-9a41-82cbb44b8ea8",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.717782569480469,
+          "skill_ID": "2e2af156-ea2d-43d4-b86d-b413bd423cf0",
+          "skill": {
+            "ID": "2e2af156-ea2d-43d4-b86d-b413bd423cf0",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Logistik"
+          }
+        },
+        {
+          "ID": "b966184c-6994-4e33-9ab1-ff4704580b04",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.735553972125344,
+          "skill_ID": "1cec8f66-f458-4640-a59c-c296662d579c",
+          "skill": {
+            "ID": "1cec8f66-f458-4640-a59c-c296662d579c",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Haltbarkeitsmanagement"
+          }
+        },
+        {
+          "ID": "ad77671d-2304-4be8-a866-d96a3d6e6c4f",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9932689812540323,
+          "skill_ID": "f825e58a-8bd3-4709-a7cf-c3c93356ee1c",
+          "skill": {
+            "ID": "f825e58a-8bd3-4709-a7cf-c3c93356ee1c",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Zuverlässigkeit"
+          }
+        },
+        {
+          "ID": "adecb2ae-c2e9-461c-a835-1da9286657c1",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9979205956850938,
+          "skill_ID": "58778ef8-67f0-4926-8449-0e343daeb04c",
+          "skill": {
+            "ID": "58778ef8-67f0-4926-8449-0e343daeb04c",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Flexibilität"
+          }
+        },
+        {
+          "ID": "7aadd55c-9d7d-427a-9328-c06e75fa46df",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.8166204062314597,
+          "skill_ID": "3127a89b-1060-47d1-82bf-d9c2bb0205c9",
+          "skill": {
+            "ID": "3127a89b-1060-47d1-82bf-d9c2bb0205c9",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Teamfähigkeit"
+          }
+        },
+        {
+          "ID": "3acf365d-0774-424a-af3f-5338a5ab7b76",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7946708205397417,
+          "skill_ID": "678d7709-ff3f-4257-aa4a-6c63a72b6f8c",
+          "skill": {
+            "ID": "678d7709-ff3f-4257-aa4a-6c63a72b6f8c",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Warenmanagement"
+          }
+        },
+        {
+          "ID": "8ede3282-20ff-4464-81b9-e90bc1da89e4",
+          "JobRequisitionsMatches_ID": "37fbc6b3-8298-49c8-a483-70b52af3883d",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.976009014233289,
+          "skill_ID": "cfc17d6a-43c8-4a91-a2e6-74cd4a85c6c6",
+          "skill": {
+            "ID": "cfc17d6a-43c8-4a91-a2e6-74cd4a85c6c6",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Effizienz"
+          }
+        }
+      ]
+    },
+    {
+      "ID": "d1e80ef3-5eb2-47f8-97d8-947dfb003c54",
+      "candidate_ID": "1edf6526-6530-4183-8947-dc3de0ddb662",
+      "createdAt": "2025-07-17T19:31:16.754Z",
+      "createdBy": "anonymous",
+      "jobRequisition_ID": "504660",
+      "matchScore": 45.45454545454545,
+      "modifiedAt": "2025-07-17T19:31:16.754Z",
+      "modifiedBy": "anonymous",
+      "candidate": {
+        "ID": "1edf6526-6530-4183-8947-dc3de0ddb662",
+        "createdAt": "2025-07-16T14:38:56.783Z",
+        "createdBy": "system",
+        "cv": "**Nina Versuchsprofil**\n\n**Nina.versuchsprofil@mail.schwarz**\n\n**Motivierter Quereinsteiger mit starkem Teamgeist**\n\n**Zusammenfassung**\n\nHochmotivierter Quereinsteiger mit ausgeprägtem Teamgeist und einer zuverlässigen, engagierten Arbeitsweise, der sich auf eine neue berufliche Herausforderung in der dynamischen Welt der Logistik freut. Schnell in der Einarbeitung und bereit, sich intensiv in alle Abläufe der Warenkommissionierung und Filialversorgung einzuarbeiten. Bringt eine hohe Lernbereitschaft sowie die Fähigkeit mit, auch in gekühlten Bereichen präzise und effizient zu arbeiten.\n\n**Schlüsselqualifikationen**\n\n* **Motivation & Lernbereitschaft:** Starker Wunsch, sich in die logistischen Prozesse des Handels einzuarbeiten.\n* **Teamfähigkeit:** Freude an der Zusammenarbeit und am gemeinsamen Erreichen von Zielen.\n* **Zuverlässigkeit & Engagement:** Hohe Arbeitsmoral und Verantwortungsbewusstsein.\n* **Anpassungsfähigkeit:** Offen für neue Arbeitsumgebungen, einschließlich gekühlter Bereiche.\n* **Organisationstalent:** Fähigkeit, Aufgaben strukturiert und sorgfältig zu erledigen.\n* **Flexibilität:** Bereitschaft zur Arbeit in flexiblen Schichtmodellen und am Wochenende.\n* **Kommunikation:** Effektiver Austausch mit Teammitgliedern.",
+        "modifiedAt": "2025-07-16T14:38:56.783Z",
+        "modifiedBy": "system",
+        "name": "CV Nina Versuchsprofil.docx"
+      },
+      "machtedskills": [
+        {
+          "ID": "ceb54a8c-afca-49df-a857-6f35b5b53077",
+          "JobRequisitionsMatches_ID": "d1e80ef3-5eb2-47f8-97d8-947dfb003c54",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9981411912292216,
+          "skill_ID": "97c9c811-3cf5-4ce2-b652-f2689b857cba",
+          "skill": {
+            "ID": "97c9c811-3cf5-4ce2-b652-f2689b857cba",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Flexibility"
+          }
+        },
+        {
+          "ID": "fcda2603-7dd4-4f02-9ffa-4975489cbc7a",
+          "JobRequisitionsMatches_ID": "d1e80ef3-5eb2-47f8-97d8-947dfb003c54",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9988978688910634,
+          "skill_ID": "0360dc2d-06bf-4a27-8066-d1cc24d449f7",
+          "skill": {
+            "ID": "0360dc2d-06bf-4a27-8066-d1cc24d449f7",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Efficiency"
+          }
+        },
+        {
+          "ID": "4a3a4fd5-7f8d-450d-b9fb-db35f053a9aa",
+          "JobRequisitionsMatches_ID": "d1e80ef3-5eb2-47f8-97d8-947dfb003c54",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.999038964927429,
+          "skill_ID": "458f4e2b-1f8e-43d5-8fe4-27dea828eb1e",
+          "skill": {
+            "ID": "458f4e2b-1f8e-43d5-8fe4-27dea828eb1e",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Reliability"
+          }
+        },
+        {
+          "ID": "567e0fc9-fcca-49a3-8c54-a2f496edea23",
+          "JobRequisitionsMatches_ID": "d1e80ef3-5eb2-47f8-97d8-947dfb003c54",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.7064418090738369,
+          "skill_ID": "4d89c98c-658b-4b4b-a724-35e1113828f9",
+          "skill": {
+            "ID": "4d89c98c-658b-4b4b-a724-35e1113828f9",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Adaptability"
+          }
+        },
+        {
+          "ID": "3b5a1f27-6429-42e0-a597-aa131c1fdc96",
+          "JobRequisitionsMatches_ID": "d1e80ef3-5eb2-47f8-97d8-947dfb003c54",
+          "createdAt": "2025-07-17T19:31:16.754Z",
+          "createdBy": "anonymous",
+          "modifiedAt": "2025-07-17T19:31:16.754Z",
+          "modifiedBy": "anonymous",
+          "similarityScore": 0.9991620151772269,
+          "skill_ID": "3368181b-f2c7-4f1c-9c30-058082715b6f",
+          "skill": {
+            "ID": "3368181b-f2c7-4f1c-9c30-058082715b6f",
+            "createdAt": "2025-07-17T19:31:16.754Z",
+            "createdBy": "anonymous",
+            "modifiedAt": "2025-07-17T19:31:16.754Z",
+            "modifiedBy": "anonymous",
+            "name": "Teamwork"
+          }
+        }
+      ]
+    }
+  ]
+}
